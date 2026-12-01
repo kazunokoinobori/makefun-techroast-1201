@@ -8,8 +8,13 @@
 // is someone else's computer": the target is a specific, recognisable
 // everyday feature (autocomplete) doing something it was never asked to
 // do. The laugh arrives in the last clause, in fewer words than the
-// setup. Lessons applied: one concrete abnormality, escalation in threes,
-// punchline at the very end, no explained humor, no second metaphor.
+// setup. A/B notes: this beat the battery-health variant ("corporate
+// for" explained the joke) and the "eleven of which were 'synergy'"
+// variant (flat ending); the virtual strongest rival — an AI assistant
+// that emailed the boss asking if its owner was still employed — lost on
+// length and a weaker final beat. Lessons applied: one concrete
+// abnormality, escalation in threes, punchline at the very end, no
+// explained humor, no second metaphor.
 //
 // Entry: a single line, 120 characters (within the 1–160 limit).
 
